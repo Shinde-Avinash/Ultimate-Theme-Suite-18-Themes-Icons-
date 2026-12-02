@@ -1,0 +1,37 @@
+{
+  "hidesExplorerArrows": false,
+  "iconDefinitions": {
+    "file": { "iconPath": "./file-default.svg" },
+    "folder": { "iconPath": "./folder.svg" },
+    "folder-open": { "iconPath": "./folder-open.svg" },
+    "cfm": { "iconPath": "./cfm.svg" },
+    "cfc": { "iconPath": "./cfc.svg" },
+    "js": { "iconPath": "./js.svg" },
+    "html": { "iconPath": "./html.svg" },
+    "css": { "iconPath": "./css.svg" },
+    "json": { "iconPath": "./json.svg" }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder-open",
+  "fileExtensions": {
+    "cfm": "cfm",
+    "cfml": "cfm",
+    "cfc": "cfc",
+    "cfs": "cfc",
+    "js": "js",
+    "mjs": "js",
+    "jsx": "js",
+    "html": "html",
+    "htm": "html",
+    "css": "css",
+    "scss": "css",
+    "json": "json",
+    "jsonc": "json"
+  },
+  "fileNames": {
+    "Application.cfc": "cfc",
+    "Application.cfm": "cfm",
+    "package.json": "json"
+  }
+}

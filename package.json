@@ -1,0 +1,141 @@
+{
+  "name": "coldfusion-ultimate-theme-suite",
+  "displayName": "ColdFusion Ultimate Theme Suite (18 Themes & Icons)",
+  "description": "Massive fully offline VS Code theme suite for ColdFusion (CFML), HTML, CSS, and JS featuring 6 Color Themes, 6 File Icon Themes, and 6 Product Icon Themes. Created by Avinash Shinde | GitHub: https://github.com/Shinde-Avinash | LinkedIn: https://www.linkedin.com/in/avinash-shinde-7628b91a5/",
+  "author": {
+    "name": "Avinash Shinde",
+    "url": "https://github.com/Shinde-Avinash"
+  },
+  "version": "3.0.0",
+  "publisher": "avinashshinde",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "coldfusion",
+    "cfml",
+    "cfc",
+    "cfm",
+    "cfscript",
+    "cfquery",
+    "neon",
+    "cyberpunk",
+    "rainbow",
+    "space",
+    "tropical",
+    "candy",
+    "high contrast",
+    "icon theme",
+    "product icon theme",
+    "offline"
+  ],
+  "icon": "icons/icon.png",
+  "contributes": {
+    "themes": [
+      {
+        "id": "neon-cyberpunk",
+        "label": "Neon Cyberpunk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/neon-cyberpunk-color-theme.json"
+      },
+      {
+        "id": "rainbow-fiesta",
+        "label": "Rainbow Fiesta",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rainbow-fiesta-color-theme.json"
+      },
+      {
+        "id": "deep-space-glow",
+        "label": "Deep Space Glow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deep-space-glow-color-theme.json"
+      },
+      {
+        "id": "tropical-paradise",
+        "label": "Tropical Paradise",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tropical-paradise-color-theme.json"
+      },
+      {
+        "id": "candy-pop",
+        "label": "Candy Pop",
+        "uiTheme": "vs-dark",
+        "path": "./themes/candy-pop-color-theme.json"
+      },
+      {
+        "id": "high-contrast-pro",
+        "label": "High-Contrast Pro",
+        "uiTheme": "hc-black",
+        "path": "./themes/high-contrast-pro-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "cf-icons-standard-realistic",
+        "label": "CF Icons: Standard Realistic",
+        "path": "./icons/set1-standard-realistic/icon-theme.json"
+      },
+      {
+        "id": "cf-icons-neon-outline",
+        "label": "CF Icons: Neon Outline",
+        "path": "./icons/set2-neon-outline/icon-theme.json"
+      },
+      {
+        "id": "cf-icons-emoji-fied",
+        "label": "CF Icons: Emoji-Fied",
+        "path": "./icons/set3-emoji-fied/icon-theme.json"
+      },
+      {
+        "id": "cf-icons-minimalist-geometric",
+        "label": "CF Icons: Minimalist Geometric",
+        "path": "./icons/set4-minimalist-geometric/icon-theme.json"
+      },
+      {
+        "id": "cf-icons-gradient-filled",
+        "label": "CF Icons: Gradient Filled",
+        "path": "./icons/set5-gradient-filled/icon-theme.json"
+      },
+      {
+        "id": "cf-icons-retro-pixel-art",
+        "label": "CF Icons: Retro Pixel Art",
+        "path": "./icons/set6-retro-pixel-art/icon-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "cf-product-fluent",
+        "label": "CF Product: Fluent Design",
+        "path": "./icons/product-sets/set1-fluent/product-icon.json"
+      },
+      {
+        "id": "cf-product-material",
+        "label": "CF Product: Material Design",
+        "path": "./icons/product-sets/set2-material/product-icon.json"
+      },
+      {
+        "id": "cf-product-neon-cyberpunk",
+        "label": "CF Product: Neon Cyberpunk Glow",
+        "path": "./icons/product-sets/set3-neon-cyberpunk/product-icon.json"
+      },
+      {
+        "id": "cf-product-hc-mono",
+        "label": "CF Product: High-Contrast Monochrome",
+        "path": "./icons/product-sets/set4-hc-monochrome/product-icon.json"
+      },
+      {
+        "id": "cf-product-duotone",
+        "label": "CF Product: Duotone Vibrant",
+        "path": "./icons/product-sets/set5-duotone/product-icon.json"
+      },
+      {
+        "id": "cf-product-holographic",
+        "label": "CF Product: Futuristic Holographic",
+        "path": "./icons/product-sets/set6-holographic/product-icon.json"
+      }
+    ]
+  }
+}

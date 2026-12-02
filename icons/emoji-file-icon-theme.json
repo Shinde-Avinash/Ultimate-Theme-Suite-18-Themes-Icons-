@@ -1,0 +1,59 @@
+{
+  "hidesExplorerArrows": false,
+  "fonts": [
+    {
+      "id": "system-emoji",
+      "src": [
+        {
+          "path": "./files/cfm.svg",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal",
+      "size": "120%"
+    }
+  ],
+  "iconDefinitions": {
+    "emoji-file": { "fontCharacter": "📄" },
+    "emoji-folder": { "fontCharacter": "📁" },
+    "emoji-folder-open": { "fontCharacter": "📂" },
+    "emoji-cfm": { "fontCharacter": "❄️" },
+    "emoji-cfc": { "fontCharacter": "⚙️" },
+    "emoji-cfml": { "fontCharacter": "🔥" },
+    "emoji-js": { "fontCharacter": "⚡" },
+    "emoji-ts": { "fontCharacter": "🔷" },
+    "emoji-html": { "fontCharacter": "🌐" },
+    "emoji-css": { "fontCharacter": "🎨" },
+    "emoji-json": { "fontCharacter": "📦" },
+    "emoji-md": { "fontCharacter": "📝" },
+    "emoji-sql": { "fontCharacter": "🗄️" },
+    "emoji-env": { "fontCharacter": "🔐" },
+    "emoji-git": { "fontCharacter": "🌿" },
+    "emoji-rocket": { "fontCharacter": "🚀" }
+  },
+  "file": "emoji-file",
+  "folder": "emoji-folder",
+  "folderExpanded": "emoji-folder-open",
+  "fileExtensions": {
+    "cfm": "emoji-cfm",
+    "cfc": "emoji-cfc",
+    "cfml": "emoji-cfml",
+    "js": "emoji-js",
+    "ts": "emoji-ts",
+    "html": "emoji-html",
+    "css": "emoji-css",
+    "json": "emoji-json",
+    "md": "emoji-md",
+    "sql": "emoji-sql",
+    "env": "emoji-env",
+    "gitignore": "emoji-git"
+  },
+  "fileNames": {
+    "Application.cfc": "emoji-rocket",
+    "application.cfc": "emoji-rocket",
+    "Application.cfm": "emoji-rocket",
+    "package.json": "emoji-json",
+    "README.md": "emoji-md"
+  }
+}

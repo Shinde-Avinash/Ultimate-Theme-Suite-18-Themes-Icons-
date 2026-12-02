@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Packaged VSIX artifacts
+*.vsix
+
+# Build / packaging temp files
+.vscode-test/
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+!.vscode/extensions.json

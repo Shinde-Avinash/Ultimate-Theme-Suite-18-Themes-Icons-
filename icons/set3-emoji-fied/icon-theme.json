@@ -1,0 +1,38 @@
+{
+  "hidesExplorerArrows": false,
+  "iconDefinitions": {
+    "file": { "fontCharacter": "📄" },
+    "folder": { "fontCharacter": "📁" },
+    "folder-open": { "fontCharacter": "📂" },
+    "cfm": { "fontCharacter": "❄️" },
+    "cfc": { "fontCharacter": "⚙️" },
+    "js": { "fontCharacter": "⚡" },
+    "html": { "fontCharacter": "🌐" },
+    "css": { "fontCharacter": "🎨" },
+    "json": { "fontCharacter": "📦" },
+    "rocket": { "fontCharacter": "🚀" }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder-open",
+  "fileExtensions": {
+    "cfm": "cfm",
+    "cfml": "cfm",
+    "cfc": "cfc",
+    "cfs": "cfc",
+    "js": "js",
+    "mjs": "js",
+    "jsx": "js",
+    "html": "html",
+    "htm": "html",
+    "css": "css",
+    "scss": "css",
+    "json": "json",
+    "jsonc": "json"
+  },
+  "fileNames": {
+    "Application.cfc": "rocket",
+    "Application.cfm": "rocket",
+    "package.json": "json"
+  }
+}
