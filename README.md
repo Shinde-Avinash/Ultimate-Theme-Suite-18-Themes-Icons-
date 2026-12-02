@@ -3,6 +3,7 @@
 A **100% offline** Visual Studio Code theme suite crafted for **ColdFusion (CFML)**, **CFScript**, **CFQuery (SQL)**, **HTML**, **CSS**, and **JavaScript/TypeScript**. Includes **6 Color Themes**, **6 File Icon Themes**, and **6 Product Icon Themes** — bundled locally with zero external CDNs or web fonts.
 
 ---
+<img width="1763" height="870" alt="image" src="https://github.com/user-attachments/assets/155e58a4-7374-4cbe-bea2-d86879c1be72" />
 
 ## Features at a Glance
 
